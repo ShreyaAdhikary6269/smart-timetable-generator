@@ -180,6 +180,4 @@ MIT License - feel free to use this project for any purpose.
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📞 Support
 
-For support, email support@smarttimetable.com or open an issue on GitHub.
